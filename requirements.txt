@@ -8,3 +8,4 @@ numpy
 Pillow
 matplotlib
 scikit-learn
+openpyxl

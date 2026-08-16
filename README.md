@@ -1,4 +1,4 @@
-# 🧴 Cosmore
+# 🧴 Cosmore+
 
 AI-powered cosmetic ingredient scanner built using OCR, computer vision and fuzzy matching.
 
@@ -45,7 +45,7 @@ notebooks/
 
 Live App:
 
-https://dragonlore.streamlit.app/
+https://cosmore.streamlit.app/
 
 ---
 
